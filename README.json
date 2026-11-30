@@ -16,7 +16,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-24T11:13:48Z",
-            "open_issues": 429,
+            "open_issues": 430,
             "owner": "Stremio",
             "repo": "stremio-bugs",
             "stars": 172,
@@ -37,7 +37,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-04-22T14:28:59Z",
-            "open_issues": 662,
+            "open_issues": 665,
             "owner": "Stremio",
             "repo": "stremio-features",
             "stars": 170,
@@ -57,11 +57,11 @@
             "id": 136023747,
             "language": "TypeScript",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T00:24:00Z",
-            "open_issues": 83,
+            "last_commit": "2026-11-29T14:24:15Z",
+            "open_issues": 84,
             "owner": "Stremio",
             "repo": "stremio-web",
-            "stars": 15669,
+            "stars": 15679,
             "topics": [
               "hacktoberfest",
               "stremio"
@@ -85,7 +85,7 @@
             "open_issues": 137,
             "owner": "Stremio",
             "repo": "stremio-core",
-            "stars": 2596,
+            "stars": 2598,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -325,7 +325,7 @@
                 "open_issues": 62,
                 "owner": "TheBeastLT",
                 "repo": "torrentio-scraper",
-                "stars": 1360,
+                "stars": 1361,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:57:09.192Z"
@@ -1216,7 +1216,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:47:39.771Z",
+    "last_updated": "2026-11-30T03:07:43.804Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools and addons for Stremio",
