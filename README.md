@@ -22,8 +22,8 @@
 
 Links to official Stremio resources:
 
-* [Bugs](https://github.com/Stremio/stremio-bugs) ⭐ 172 | 🐛 430 | 📅 2026-11-24
-* [Feature requests](https://github.com/Stremio/stremio-features) ⭐ 170 | 🐛 665 | 📅 2026-04-22
+* [Bugs](https://github.com/Stremio/stremio-bugs) ⭐ 172 | 🐛 441 | 📅 2026-11-24
+* [Feature requests](https://github.com/Stremio/stremio-features) ⭐ 170 | 🐛 678 | 📅 2026-04-22
 * [Website](https://www.stremio.com/)
 * [Blog](https://blog.strem.io/)
 * [Support](https://stremio.zendesk.com/)
@@ -38,10 +38,10 @@ Community:
 
 Open source code:
 
-* [Stremio Web](https://github.com/stremio/stremio-web) ⭐ 15,679 | 🐛 84 | 🌐 TypeScript | 📅 2026-11-29
-* [Stremio Core](https://github.com/Stremio/stremio-core/tree/development) ⭐ 2,598 | 🐛 137 | 🌐 Rust | 📅 2026-11-28
+* [Stremio Web](https://github.com/stremio/stremio-web) ⭐ 15,680 | 🐛 80 | 🌐 TypeScript | 📅 2026-11-30
+* [Stremio Core](https://github.com/Stremio/stremio-core/tree/development) ⭐ 2,601 | 🐛 66 | 🌐 Rust | 📅 2026-11-30
 * [Addon SDK](https://github.com/Stremio/stremio-addon-sdk) ⭐ 1,464 | 🐛 78 | 🌐 JavaScript | 📅 2026-11-01
-* [Stremio Desktop](https://github.com/stremio/stremio-shell) ⭐ 942 | 🐛 146 | 🌐 C++ | 📅 2026-03-27
+* [Stremio Desktop](https://github.com/stremio/stremio-shell) ⭐ 943 | 🐛 146 | 🌐 C++ | 📅 2026-03-27
 
 ## Unofficial communities
 
@@ -63,7 +63,7 @@ Official:
   * [Addon list including links to their GitHub repository](https://github.com/sungshon/PimpMyStremio/blob/master/src/addonsList.json) ⭐ 508 | 🐛 37 | 🌐 JavaScript | 📅 2023-10-25
   * [Reddit post with further info](https://www.reddit.com/r/Stremio/comments/db9qmn/what_is_pimpmystremio_xpost_from_rstremioaddons/)
   * [Tutorial for running PMS on Android](https://gist.github.com/sleeyax/e9635eb352a4fcdf94194f763d743689)
-* [Stremio Downloader](https://github.com/BurningSands70/stremio-downloader) ⭐ 434 | 🐛 17 | 🌐 JavaScript | 📅 2023-09-04: Allows you to download streams from Stremio
+* [Stremio Downloader](https://github.com/BurningSands70/stremio-downloader) ⭐ 435 | 🐛 17 | 🌐 JavaScript | 📅 2023-09-04: Allows you to download streams from Stremio
 * [Stremio-RaspberryPi](https://github.com/shivasiddharth/Stremio-RaspberryPi) ⭐ 188 | 🐛 15 | 🌐 Shell | 📅 2026-02-25: Helps you to run Stremio on a Raspberry Pi
 * [Stremio Install Scripts](https://github.com/alexandru-balan/Stremio-Install-Scripts) ⭐ 95 | 🐛 11 | 🌐 Shell | 📅 2022-01-31: Scripts that are meant to install Stremio and its dependencies on systems that do not provide an official installation for Stremio
 * [Flatpak package](https://github.com/bilelmoussaoui/stremio-flatpak) ⚠️ Archived: Stremio installer for systems with [Flatpak](https://flatpak.org/)
@@ -114,7 +114,7 @@ Torrent streams:
 
 ### Catalogs
 
-* [Kitsu animes](https://github.com/TheBeastLT/stremio-kitsu-anime) ⭐ 36 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-26: Provides several [Kitsu](https://kitsu.io) anime catalogs (All, Top Rated, Most Popular, Trending) and metadata for them
+* [Kitsu animes](https://github.com/TheBeastLT/stremio-kitsu-anime) ⭐ 36 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-30: Provides several [Kitsu](https://kitsu.io) anime catalogs (All, Top Rated, Most Popular, Trending) and metadata for them
 * [Top movies](https://github.com/doingodswork/stremio-top-movies) ⭐ 30 | 🐛 1 | 🌐 Go | 📅 2021-09-04: Contains multiple catalogs of top movies: IMDb Top 250, IMDb Most Popular, Top Box Office, Rotten Tomatoes Certified Fresh Movies, Academy Award for Best Picture, Cannes Film Festival Palme, Venice Film Festival Golden Lion, Berlin International Film Festival Golden Bear
 * [IMDb list](https://github.com/jaruba/stremio-imdb-list) ⭐ 12 | 🐛 1 | 🌐 JavaScript | 📅 2023-12-22: Allows you to use any IMDb list as catalog
 * [IMDb tag](https://github.com/jaruba/stremio-imdb-tag) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2020-04-21: Allows you to dynamically create a catalog from an IMDb tag
@@ -148,8 +148,8 @@ Examples not using any SDK:
 * [Python Addon Example & Tutorial](https://github.com/Stremio/addon-helloworld-python) ⭐ 32 | 🐛 2 | 🌐 Python | 📅 2019-02-22
 * [IMDB Watchlist - Node.js Express Addon Using User Data and Proxying Another Stremio Addon](https://github.com/jaruba/stremio-imdb-watchlist) ⭐ 20 | 🐛 3 | 🌐 JavaScript | 📅 2020-04-21
 * [IMDB Lists - Node.js Express Addon Using User Data and Ajax Calls](https://github.com/jaruba/stremio-imdb-list) ⭐ 12 | 🐛 1 | 🌐 JavaScript | 📅 2023-12-22
+* [PHP Addon Example & Tutorial](https://github.com/Stremio/stremio-php-addon-example) ⭐ 11 | 🐛 1 | 🌐 PHP | 📅 2019-02-18
 * [Go Addon Example](https://github.com/Stremio/addon-helloworld-go) ⭐ 11 | 🐛 2 | 🌐 Go | 📅 2022-11-10
-* [PHP Addon Example & Tutorial](https://github.com/Stremio/stremio-php-addon-example) ⭐ 10 | 🐛 1 | 🌐 PHP | 📅 2019-02-18
 * [C# Addon Example](https://github.com/Stremio/addon-helloworld-csharp) ⭐ 7 | 🐛 0 | 🌐 C# | 📅 2019-02-14
 * [Node.js Express Addon Example & Tutorial](https://github.com/Stremio/addon-helloworld-express) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2019-02-19
 * [Ruby Addon Example & Tutorial](https://github.com/Stremio/addon-helloworld-ruby) ⭐ 5 | 🐛 0 | 🌐 Ruby | 📅 2019-02-15
@@ -176,4 +176,4 @@ related or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

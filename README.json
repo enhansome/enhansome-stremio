@@ -16,7 +16,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-24T11:13:48Z",
-            "open_issues": 430,
+            "open_issues": 441,
             "owner": "Stremio",
             "repo": "stremio-bugs",
             "stars": 172,
@@ -37,7 +37,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-04-22T14:28:59Z",
-            "open_issues": 665,
+            "open_issues": 678,
             "owner": "Stremio",
             "repo": "stremio-features",
             "stars": 170,
@@ -57,11 +57,11 @@
             "id": 136023747,
             "language": "TypeScript",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T14:24:15Z",
-            "open_issues": 84,
+            "last_commit": "2026-11-30T22:59:37Z",
+            "open_issues": 80,
             "owner": "Stremio",
             "repo": "stremio-web",
-            "stars": 15679,
+            "stars": 15680,
             "topics": [
               "hacktoberfest",
               "stremio"
@@ -81,11 +81,11 @@
             "id": 163698806,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:28:18Z",
-            "open_issues": 137,
+            "last_commit": "2026-11-30T21:06:13Z",
+            "open_issues": 66,
             "owner": "Stremio",
             "repo": "stremio-core",
-            "stars": 2598,
+            "stars": 2601,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -131,7 +131,7 @@
             "open_issues": 146,
             "owner": "Stremio",
             "repo": "stremio-shell",
-            "stars": 942,
+            "stars": 943,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -201,7 +201,7 @@
             "open_issues": 17,
             "owner": "BurningSands70",
             "repo": "stremio-downloader",
-            "stars": 434,
+            "stars": 435,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -705,7 +705,7 @@
                 "id": 177598596,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T14:53:20Z",
+                "last_commit": "2026-11-30T20:19:39Z",
                 "open_issues": 3,
                 "owner": "TheBeastLT",
                 "repo": "stremio-kitsu-anime",
@@ -1108,6 +1108,27 @@
         },
         {
           "node_type": "item",
+          "title": "PHP Addon Example & Tutorial",
+          "description": "Stremio/stremio-php-addon-example",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "PHP Add-on Example for Stremio",
+            "homepage": null,
+            "id": 149131697,
+            "language": "PHP",
+            "license": null,
+            "last_commit": "2019-02-18T19:00:49Z",
+            "open_issues": 1,
+            "owner": "Stremio",
+            "repo": "stremio-php-addon-example",
+            "stars": 11,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T05:57:09.192Z"
+        },
+        {
+          "node_type": "item",
           "title": "Go Addon Example",
           "description": "Stremio/addon-helloworld-go",
           "children": [],
@@ -1123,27 +1144,6 @@
             "owner": "Stremio",
             "repo": "addon-helloworld-go",
             "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T05:57:09.192Z"
-        },
-        {
-          "node_type": "item",
-          "title": "PHP Addon Example & Tutorial",
-          "description": "Stremio/stremio-php-addon-example",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "PHP Add-on Example for Stremio",
-            "homepage": null,
-            "id": 149131697,
-            "language": "PHP",
-            "license": null,
-            "last_commit": "2019-02-18T19:00:49Z",
-            "open_issues": 1,
-            "owner": "Stremio",
-            "repo": "stremio-php-addon-example",
-            "stars": 10,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -1216,7 +1216,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:07:43.804Z",
+    "last_updated": "2026-12-01T10:23:20.989Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools and addons for Stremio",
