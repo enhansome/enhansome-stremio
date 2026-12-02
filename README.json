@@ -40,7 +40,7 @@
             "open_issues": 678,
             "owner": "Stremio",
             "repo": "stremio-features",
-            "stars": 170,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -57,11 +57,11 @@
             "id": 136023747,
             "language": "TypeScript",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T22:59:37Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-02T13:17:53Z",
+            "open_issues": 76,
             "owner": "Stremio",
             "repo": "stremio-web",
-            "stars": 15680,
+            "stars": 15693,
             "topics": [
               "hacktoberfest",
               "stremio"
@@ -81,11 +81,11 @@
             "id": 163698806,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-30T21:06:13Z",
-            "open_issues": 66,
+            "last_commit": "2026-12-02T14:48:31Z",
+            "open_issues": 67,
             "owner": "Stremio",
             "repo": "stremio-core",
-            "stars": 2601,
+            "stars": 2607,
             "topics": []
           },
           "first_seen": "2026-08-28T05:57:09.192Z"
@@ -106,7 +106,7 @@
             "open_issues": 78,
             "owner": "Stremio",
             "repo": "stremio-addon-sdk",
-            "stars": 1464,
+            "stars": 1466,
             "topics": [
               "media-center",
               "stremio",
@@ -325,7 +325,7 @@
                 "open_issues": 62,
                 "owner": "TheBeastLT",
                 "repo": "torrentio-scraper",
-                "stars": 1361,
+                "stars": 1362,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:57:09.192Z"
@@ -346,7 +346,7 @@
                 "open_issues": 10,
                 "owner": "gorlev",
                 "repo": "orion-stremio-addon",
-                "stars": 99,
+                "stars": 100,
                 "topics": [
                   "stream",
                   "streaming",
@@ -817,7 +817,7 @@
             "open_issues": 78,
             "owner": "Stremio",
             "repo": "stremio-addon-sdk",
-            "stars": 1464,
+            "stars": 1466,
             "topics": [
               "media-center",
               "stremio",
@@ -1013,7 +1013,7 @@
             "open_issues": 78,
             "owner": "Stremio",
             "repo": "stremio-addon-sdk",
-            "stars": 1464,
+            "stars": 1466,
             "topics": [
               "media-center",
               "stremio",
@@ -1216,7 +1216,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:23:20.989Z",
+    "last_updated": "2026-12-02T17:14:53.933Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools and addons for Stremio",
